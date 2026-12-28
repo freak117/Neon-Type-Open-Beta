@@ -48,4 +48,14 @@ I'll keep working on it as time and energy allow. This is a direction, not a fea
 
 [Download v0.1.0](https://github.com/freak117/Neon-Type-Open-Beta/releases/tag/v0.1.0)
 
-**License:** A project-wide open-source license has not yet been selected. Third-party notices are retained in `adaptive_vendor/NOTICE.txt`.
+## Source layout
+
+- `app/` — editor, cleaning, models and runtime resources.
+- `tests/` — regression tests and built-in self-checks.
+- `packaging/` — Windows build and installer recipes.
+- `tools/` — optional benchmarks, historical tools and release utilities.
+- `examples/` — screenshots, sample artwork and selected research.
+
+See [build instructions](BUILD.md) for running the project and its checks. The release tag retains the exact original 0.1.0 source; the current branch has reorganized source, with the same application behavior tested in a separate build.
+
+**License:** A project-wide open-source license has not yet been selected. Third-party notices are retained in `app/adaptive_vendor/NOTICE.txt`.
