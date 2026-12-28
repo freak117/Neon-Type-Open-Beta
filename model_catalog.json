@@ -1,0 +1,236 @@
+{
+  "rapid": {
+    "title": "RapidOCR",
+    "description": "Базовое OCR и поиск текста; CPU",
+    "version": "PP-OCRv6 / v4",
+    "runtime": "builtin",
+    "files": [
+      {
+        "path": "rapidocr/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+        "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/cls/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+        "bytes": 585532,
+        "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+      },
+      {
+        "path": "rapidocr/PP-OCRv6_det_small.onnx",
+        "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/det/PP-OCRv6_det_small.onnx",
+        "bytes": 9929594,
+        "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f"
+      },
+      {
+        "path": "rapidocr/PP-OCRv6_rec_small.onnx",
+        "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_small.onnx",
+        "bytes": 21234383,
+        "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+      }
+    ]
+  },
+  "ctd": {
+    "title": "Comic Text Detector",
+    "description": "Точные маски и обнаружение текста; CPU",
+    "version": "1.0",
+    "runtime": "builtin",
+    "files": [
+      {
+        "path": "comictextdetector.pt.onnx",
+        "url": "https://huggingface.co/dreMaz/mit_models/resolve/a80f1d534b6e4b296967bc751107cc42eb17c900/comictextdetector.pt.onnx",
+        "bytes": 94669756,
+        "sha256": "1a86ace74961413cbd650002e7bb4dcec4980ffa21b2f19b86933372071d718f"
+      }
+    ]
+  },
+  "rt_detr": {
+    "title": "RT-DETR · целые реплики",
+    "description": "Детекция текста и облачков; INT8, CPU",
+    "version": "ogkalu / RT-DETR v2 / 16e8a62; Apache-2.0, model card HF",
+    "runtime": "builtin",
+    "files": [
+      {
+        "path": "rt-detr/detector_int8.onnx",
+        "url": "https://huggingface.co/ogkalu/comic-text-and-bubble-detector/resolve/16e8a622f91fabc6b5b65c96d32d1183f8843546/detector_int8.onnx",
+        "bytes": 43838857,
+        "sha256": "b5022ad46416b6fe4f88b0cc082cfd2ff5b1cfc624088c2f19879485493f5913"
+      }
+    ]
+  },
+  "lama": {
+    "title": "Big-LaMa",
+    "description": "Восстановление сложного фона",
+    "version": "TorchScript",
+    "runtime": "torch",
+    "files": [
+      {
+        "path": "big-lama.pt",
+        "url": "https://github.com/Sanster/models/releases/download/add_big_lama/big-lama.pt",
+        "bytes": 205669692,
+        "sha256": "344c77bbcb158f17dd143070d1e789f38a66c04202311ae3a258ef66667a9ea9"
+      }
+    ]
+  },
+  "anime_lama": {
+    "title": "Anime Manga Big-LaMa",
+    "description": "Восстановление рисунка манги",
+    "version": "TorchScript",
+    "runtime": "torch",
+    "files": [
+      {
+        "path": "anime-manga-big-lama.pt",
+        "url": "https://github.com/Sanster/models/releases/download/AnimeMangaInpainting/anime-manga-big-lama.pt",
+        "bytes": 205717870,
+        "sha256": "479d3afdcb7ed2fd944ed4ebcc39ca45b33491f0f2e43eb1000bd623cfb41823"
+      }
+    ]
+  },
+  "hayai": {
+    "title": "Hayai OCR",
+    "description": "Распознавание японского; ONNX INT8",
+    "version": "hayai-ocr-v27-int8",
+    "runtime": "ocr",
+    "files": [
+      {
+        "path": "hayai-ocr-v27-int8/hayai_decode_int8.onnx",
+        "url": "https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/hayai_decode_int8.onnx",
+        "bytes": 87780429,
+        "sha256": "912ac589f2e537295be6a57b84dce64950a2f67b2c92125b665aea9bf543a930"
+      },
+      {
+        "path": "hayai-ocr-v27-int8/hayai_onnx_config.json",
+        "url": "https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/hayai_onnx_config.json",
+        "bytes": 193,
+        "sha256": "f864080a1a5e77fc904165ec8891b13200007c0b674b6d97e2c3937c3400d600"
+      },
+      {
+        "path": "hayai-ocr-v27-int8/hayai_prefill_int8.onnx",
+        "url": "https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/hayai_prefill_int8.onnx",
+        "bytes": 179811173,
+        "sha256": "a4c122a620742d55ecdf8d01dd5c658a91dd2be8e49472c68fb8cfdea81de65b"
+      },
+      {
+        "path": "hayai-ocr-v27-int8/pos_embedding.npy",
+        "url": "https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/pos_embedding.npy",
+        "bytes": 786560,
+        "sha256": "1f17badc2e3b79ce56ba095ea1b9b3cd1ed4edbeaffd03f9c230a5b4d803394f"
+      },
+      {
+        "path": "hayai-ocr-v27-int8/tokenizer.json",
+        "url": "https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/tokenizer.json",
+        "bytes": 1247253,
+        "sha256": "f8a0a909c628a684fe463094614e236a8b1d3609e7770f77e7beafaf1056bf13"
+      },
+      {
+        "path": "hayai-ocr-v27-int8/tokenizer_config.json",
+        "url": "https://huggingface.co/JustANormalTinkerer/hayai-ocr-v2.7-supernova-onnx/resolve/22f62c732573c18a5d8cc4c19fd6caab8e93178b/tokenizer_config.json",
+        "bytes": 273,
+        "sha256": "9759e9764a4cd4474f6d877b63f39b5843fd270798f103f2fd4fc9b8923c3712"
+      }
+    ]
+  },
+  "paddle": {
+    "title": "PaddleOCR-VL 1.8",
+    "description": "Улучшенное многоязычное OCR",
+    "version": "paddleocr-vl-1.8",
+    "runtime": "ocr",
+    "files": [
+      {
+        "path": "paddleocr-vl-1.8/added_tokens.json",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/added_tokens.json",
+        "bytes": 25435,
+        "sha256": "d6c4f5455c5a5f4fe27fc12fcb48e1823829ace3cf43c64fd9f08199e0c91a73"
+      },
+      {
+        "path": "paddleocr-vl-1.8/args.json",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/args.json",
+        "bytes": 32540,
+        "sha256": "9501eb9da38efe63b44bccc44b3ed963a8ab1037221488a02ca9bdbe230f2242"
+      },
+      {
+        "path": "paddleocr-vl-1.8/chat_template.jinja",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/chat_template.jinja",
+        "bytes": 1474,
+        "sha256": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8"
+      },
+      {
+        "path": "paddleocr-vl-1.8/config.json",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/config.json",
+        "bytes": 2155,
+        "sha256": "7dc0128ff592e66934f0894d894fef61a960a9446995801ff98c895b77c0c7f3"
+      },
+      {
+        "path": "paddleocr-vl-1.8/generation_config.json",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/generation_config.json",
+        "bytes": 133,
+        "sha256": "f688e88f7f102d267e2d4b774b521f019f92ad279ad4b9cfbf7d1fd9f6abd28c"
+      },
+      {
+        "path": "paddleocr-vl-1.8/model.safetensors",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/model.safetensors",
+        "bytes": 1917255968,
+        "sha256": "f81de9c1db9fa5efcc0e7b330ae139303293706c071bbaeea2b0e8cd21c66b61"
+      },
+      {
+        "path": "paddleocr-vl-1.8/preprocessor_config.json",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/preprocessor_config.json",
+        "bytes": 641,
+        "sha256": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e"
+      },
+      {
+        "path": "paddleocr-vl-1.8/processor_config.json",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/processor_config.json",
+        "bytes": 137,
+        "sha256": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0"
+      },
+      {
+        "path": "paddleocr-vl-1.8/special_tokens_map.json",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/special_tokens_map.json",
+        "bytes": 1152,
+        "sha256": "215bf3a1b155fafe3497f8790bedf280af92d29c2f0286c2f87a5c78baff8f7c"
+      },
+      {
+        "path": "paddleocr-vl-1.8/tokenizer.json",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/tokenizer.json",
+        "bytes": 11189060,
+        "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d"
+      },
+      {
+        "path": "paddleocr-vl-1.8/tokenizer.model",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/tokenizer.model",
+        "bytes": 1614363,
+        "sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df"
+      },
+      {
+        "path": "paddleocr-vl-1.8/tokenizer_config.json",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/resolve/7ce6ff8e4aac449e61f6086641912161b09216ae/tokenizer_config.json",
+        "bytes": 186948,
+        "sha256": "60a639c9e6933f4b4f14fa53a57bc15eb3d14ea6909637577582c27975d37c23"
+      }
+    ]
+  },
+  "ctm": {
+    "title": "Comic Text Mask (CPU)",
+    "description": "Дополнительная локальная маска букв для адаптивного клина",
+    "version": "DeWoke ONNX / MIT; SHA256 закреплён",
+    "runtime": "builtin",
+    "files": [
+      {
+        "path": "comic-text-mask.onnx",
+        "url": "https://huggingface.co/DeWoke/comic-text-mask-onnx/resolve/main/model.onnx",
+        "bytes": 57312337,
+        "sha256": "39bc654215441407f2df02177af0143c176af338770ae0da6cd9fad3197dc853"
+      }
+    ]
+  },
+  "sam": {
+    "title": "Koharu Text SAM (CUDA)",
+    "description": "Более точное выделение текста; опционально, GPU BF16 и 7 ГБ свободной VRAM",
+    "version": "5dd97423e0fbf2404264979136d47e8101144046 / Apache-2.0",
+    "runtime": "sam",
+    "files": [
+      {
+        "path": "koharu-text-sam-ts-l.safetensors",
+        "url": "https://huggingface.co/mayocream/koharu-text-sam-ts-l/resolve/5dd97423e0fbf2404264979136d47e8101144046/model.safetensors",
+        "bytes": 1355824988,
+        "sha256": "bcd9525291677f467f0603509a0ca3df35711b4e3417cefce8da6bfc97164f45"
+      }
+    ]
+  }
+}

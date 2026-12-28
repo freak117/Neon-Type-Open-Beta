@@ -1,0 +1,36 @@
+{
+  "cuda": [
+    {
+      "path": "torch-2.11.0+cu128-cp313-cp313-win_amd64.whl",
+      "url": "https://download-r2.pytorch.org/whl/cu128/torch-2.11.0%2Bcu128-cp313-cp313-win_amd64.whl",
+      "bytes": 2753196039,
+      "sha256": "6f367e62fd81b75cdf23ca4b75ced834d2db2cf98d1588ac935bde345de9de23"
+    },
+    {
+      "path": "torchvision-0.26.0+cu128-cp313-cp313-win_amd64.whl",
+      "url": "https://download-r2.pytorch.org/whl/cu128/torchvision-0.26.0%2Bcu128-cp313-cp313-win_amd64.whl",
+      "bytes": 9649962,
+      "sha256": "0232cb219927a52d6c98ff202f32d1cdf4802c2195a85fc1f1a0c1b0b4983a4d"
+    }
+  ],
+  "cpu": [
+    {
+      "path": "torch-2.11.0+cpu-cp313-cp313-win_amd64.whl",
+      "url": "https://download-r2.pytorch.org/whl/cpu/torch-2.11.0%2Bcpu-cp313-cp313-win_amd64.whl",
+      "bytes": 114468993,
+      "sha256": "ed70d4a4fc9f8b826c02fa1a9800a83820fb2fa6ae607680b53390f9ef394d85"
+    },
+    {
+      "path": "torchvision-0.26.0+cpu-cp313-cp313-win_amd64.whl",
+      "url": "https://download-r2.pytorch.org/whl/cpu/torchvision-0.26.0%2Bcpu-cp313-cp313-win_amd64.whl",
+      "bytes": 4319992,
+      "sha256": "34ac55a1f614baca2e0f5cef20ddb36184ee3503423871260e1ddd72caf9cb5f"
+    }
+  ],
+  "python": {
+    "path": "python-embed.zip",
+    "url": "https://www.python.org/ftp/python/3.13.0/python-3.13.0-embed-amd64.zip",
+    "bytes": 12499601,
+    "sha256": "01c32d0737432240adcf0bbc1d32327f0976d3a1e1427774bc8febc8f1c03111"
+  }
+}

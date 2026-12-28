@@ -1,0 +1,4 @@
+Hi-SAM: https://github.com/ymy-k/Hi-SAM at 69009434d4dba5541f228d8f5acb0754c333d417, Apache-2.0. Original code unmodified.
+einops 0.8.2: https://github.com/arogozhnikov/einops, MIT.
+Koharu Text SAM-TS-L: https://huggingface.co/mayocream/koharu-text-sam-ts-l, Apache-2.0; downloaded separately, never bundled.
+Comic Text Mask: https://huggingface.co/DeWoke/comic-text-mask-onnx, MIT; downloaded separately, never bundled.
