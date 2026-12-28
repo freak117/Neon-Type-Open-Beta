@@ -16,13 +16,17 @@ If you try the beta, I'd especially like to know which parts of your actual work
 
 ## A look at the workflow
 
-![Original, clean background and typeset preview](examples/workflow.png)
+[Original, clean and typeset comparison](examples/workflow.png)
 
 A real page from David Revoy’s webcomic *Pepper&Carrot*, episode 34 (CC BY 4.0). Six selected bubbles in the comparison were cleaned and typeset using Neon Type 0.1.0; regions and Russian translations were supplied manually. Faint traces may remain on close inspection. This is a simple-bubble demonstration, not automatic cleaning over complex artwork. [Artwork credits and license](examples/ATTRIBUTION.md).
 
 ![Neon Type editor in Open Beta 0.1.0](examples/editor.png)
 
 The editor keeps the source page, text regions and translation side by side. Drafts remain drafts until approved for export.
+
+![SUUSH — 0.1.0 cleaning comparison](examples/private-evaluation/suush-feature.png)
+
+Private publisher-preview evaluation only; [source, conditions and redistribution caution](examples/GALLERY.md). More examples: [gallery](examples/GALLERY.md) · [settings guide](examples/SETTINGS_GUIDE.md).
 
 ## What we've tested
 

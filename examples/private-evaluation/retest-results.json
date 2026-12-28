@@ -1,0 +1,373 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-28",
+  "archive_date": "2026-12-25",
+  "fixed_region_runs": [
+    {
+      "case": "SUUSH",
+      "mode": "historical_settings",
+      "model": "smart",
+      "mask": "hybrid",
+      "expand": 4,
+      "force": true,
+      "box": [
+        317,
+        1738,
+        659,
+        1959
+      ],
+      "ref": [
+        363,
+        1775,
+        604,
+        1911
+      ],
+      "source_sha": "cec16c94651081eafe4b6cfa06a5a2855bfbeb69aa2723c8bcabd54c9385d32b",
+      "source_unchanged": true,
+      "changed": 20530,
+      "outside_box": 0,
+      "warnings": [],
+      "notices": [],
+      "seconds": 4.78
+    },
+    {
+      "case": "SUUSH",
+      "mode": "smart_select",
+      "model": "smart_adaptive",
+      "mask": "hybrid",
+      "expand": 0,
+      "force": false,
+      "box": [
+        317,
+        1738,
+        659,
+        1959
+      ],
+      "ref": [
+        363,
+        1775,
+        604,
+        1911
+      ],
+      "source_sha": "cec16c94651081eafe4b6cfa06a5a2855bfbeb69aa2723c8bcabd54c9385d32b",
+      "source_unchanged": true,
+      "changed": 18491,
+      "outside_box": 0,
+      "warnings": [],
+      "notices": [
+        "1: Адаптивный клинер: нейросетевое восстановление; модели CTD, CTM, SAM.",
+        "1: Умный подбор: 1 попыток; base / anime_lama; нет уверенного выигрыша; сохранён адаптивный вариант.",
+        "1: Требуется ручная проверка: нейросетевое восстановление не гарантирует точность рисунка."
+      ],
+      "seconds": 6.68
+    },
+    {
+      "case": "SUUSH",
+      "mode": "direct_lama_ctd",
+      "model": "lama",
+      "mask": "ctd",
+      "expand": 4,
+      "force": false,
+      "box": [
+        317,
+        1738,
+        659,
+        1959
+      ],
+      "ref": [
+        363,
+        1775,
+        604,
+        1911
+      ],
+      "source_sha": "cec16c94651081eafe4b6cfa06a5a2855bfbeb69aa2723c8bcabd54c9385d32b",
+      "source_unchanged": true,
+      "changed": 20530,
+      "outside_box": 0,
+      "warnings": [],
+      "notices": [],
+      "seconds": 2.82
+    },
+    {
+      "case": "BRRR",
+      "mode": "historical_settings",
+      "model": "smart",
+      "mask": "hybrid",
+      "expand": 4,
+      "force": true,
+      "box": [
+        1316,
+        2046,
+        1483,
+        2144
+      ],
+      "ref": [
+        1339,
+        2051,
+        1480,
+        2138
+      ],
+      "source_sha": "cec16c94651081eafe4b6cfa06a5a2855bfbeb69aa2723c8bcabd54c9385d32b",
+      "source_unchanged": true,
+      "changed": 0,
+      "outside_box": 0,
+      "warnings": [
+        "1: Smart: исходный текст сохранился после восстановления; требуется уточнить маску"
+      ],
+      "notices": [],
+      "seconds": 6.54
+    },
+    {
+      "case": "BRRR",
+      "mode": "smart_select",
+      "model": "smart_adaptive",
+      "mask": "hybrid",
+      "expand": 0,
+      "force": false,
+      "box": [
+        1316,
+        2046,
+        1483,
+        2144
+      ],
+      "ref": [
+        1339,
+        2051,
+        1480,
+        2138
+      ],
+      "source_sha": "cec16c94651081eafe4b6cfa06a5a2855bfbeb69aa2723c8bcabd54c9385d32b",
+      "source_unchanged": true,
+      "changed": 0,
+      "outside_box": 0,
+      "warnings": [
+        "1: В области остались контрастные штрихи исходника; проверьте маску и границы"
+      ],
+      "notices": [
+        "1: Адаптивный клинер: нейросетевое восстановление; модели CTD, CTM, SAM.",
+        "1: Расширение маски отклонено: добавленные пиксели недостаточно подтверждены независимыми детекторами.",
+        "1: Умный подбор: 2 попыток; base / anime_lama; нет уверенного выигрыша; сохранён адаптивный вариант.",
+        "1: Требуется ручная проверка: нейросетевое восстановление не гарантирует точность рисунка."
+      ],
+      "seconds": 3.3
+    },
+    {
+      "case": "BRRR",
+      "mode": "direct_lama_ctd",
+      "model": "lama",
+      "mask": "ctd",
+      "expand": 4,
+      "force": false,
+      "box": [
+        1316,
+        2046,
+        1483,
+        2144
+      ],
+      "ref": [
+        1339,
+        2051,
+        1480,
+        2138
+      ],
+      "source_sha": "cec16c94651081eafe4b6cfa06a5a2855bfbeb69aa2723c8bcabd54c9385d32b",
+      "source_unchanged": true,
+      "changed": 0,
+      "outside_box": 0,
+      "warnings": [
+        "1: CTD: текст не найден в выбранной области"
+      ],
+      "notices": [],
+      "seconds": 0.5
+    },
+    {
+      "case": "RED_GRADIENT",
+      "mode": "historical_settings",
+      "model": "smart",
+      "mask": "hybrid",
+      "expand": 4,
+      "force": true,
+      "box": [
+        345,
+        188,
+        919,
+        242
+      ],
+      "ref": [
+        345,
+        188,
+        919,
+        242
+      ],
+      "source_sha": "92dcf730befee9842098e12cae33452d9969fa8f17f68309de89d4debdb7eb9f",
+      "source_unchanged": true,
+      "changed": 10010,
+      "outside_box": 0,
+      "warnings": [],
+      "notices": [],
+      "seconds": 3.98
+    },
+    {
+      "case": "RED_GRADIENT",
+      "mode": "smart_select",
+      "model": "smart_adaptive",
+      "mask": "hybrid",
+      "expand": 0,
+      "force": false,
+      "box": [
+        345,
+        188,
+        919,
+        242
+      ],
+      "ref": [
+        345,
+        188,
+        919,
+        242
+      ],
+      "source_sha": "92dcf730befee9842098e12cae33452d9969fa8f17f68309de89d4debdb7eb9f",
+      "source_unchanged": true,
+      "changed": 5080,
+      "outside_box": 0,
+      "warnings": [],
+      "notices": [],
+      "seconds": 0.04
+    },
+    {
+      "case": "HATCH",
+      "mode": "historical_settings",
+      "model": "smart",
+      "mask": "hybrid",
+      "expand": 4,
+      "force": true,
+      "box": [
+        352,
+        309,
+        1019,
+        445
+      ],
+      "ref": [
+        352,
+        309,
+        1019,
+        445
+      ],
+      "source_sha": "4422be46ea313e46fa67b23e3c3ac797bd1fd6e0ed5b3ca24d7ee85afe4d05bf",
+      "source_unchanged": true,
+      "changed": 60125,
+      "outside_box": 0,
+      "warnings": [],
+      "notices": [],
+      "seconds": 4.25
+    },
+    {
+      "case": "HATCH",
+      "mode": "smart_select",
+      "model": "smart_adaptive",
+      "mask": "hybrid",
+      "expand": 0,
+      "force": false,
+      "box": [
+        352,
+        309,
+        1019,
+        445
+      ],
+      "ref": [
+        352,
+        309,
+        1019,
+        445
+      ],
+      "source_sha": "4422be46ea313e46fa67b23e3c3ac797bd1fd6e0ed5b3ca24d7ee85afe4d05bf",
+      "source_unchanged": true,
+      "changed": 25698,
+      "outside_box": 0,
+      "warnings": [],
+      "notices": [],
+      "seconds": 0.07
+    },
+    {
+      "case": "FACADE",
+      "mode": "historical_settings",
+      "model": "smart",
+      "mask": "hybrid",
+      "expand": 4,
+      "force": true,
+      "box": [
+        367,
+        217,
+        669,
+        325
+      ],
+      "ref": [
+        367,
+        217,
+        669,
+        325
+      ],
+      "source_sha": "4e9dbc0aeb3c5c4a10acac4618905a5ad924d78aafcb359f47f470975ee9c66b",
+      "source_unchanged": true,
+      "changed": 7269,
+      "outside_box": 0,
+      "warnings": [],
+      "notices": [],
+      "seconds": 6.53
+    },
+    {
+      "case": "FACADE",
+      "mode": "smart_select",
+      "model": "smart_adaptive",
+      "mask": "hybrid",
+      "expand": 0,
+      "force": false,
+      "box": [
+        367,
+        217,
+        669,
+        325
+      ],
+      "ref": [
+        367,
+        217,
+        669,
+        325
+      ],
+      "source_sha": "4e9dbc0aeb3c5c4a10acac4618905a5ad924d78aafcb359f47f470975ee9c66b",
+      "source_unchanged": true,
+      "changed": 0,
+      "outside_box": 0,
+      "warnings": [
+        "1: В области остались контрастные штрихи исходника; проверьте маску и границы"
+      ],
+      "notices": [
+        "1: Адаптивный клинер: нейросетевое восстановление; модели CTD, CTM, SAM.",
+        "1: Расширение маски отклонено: добавленные пиксели недостаточно подтверждены независимыми детекторами.",
+        "1: Умный подбор: 2 попыток; base / anime_lama; нет уверенного выигрыша; сохранён адаптивный вариант.",
+        "1: Требуется ручная проверка: нейросетевое восстановление не гарантирует точность рисунка."
+      ],
+      "seconds": 3.35
+    }
+  ],
+  "supplied_mask_runs": [
+    {
+      "case": "BRRR",
+      "mode": "lama",
+      "mask": "archived experimental color mask",
+      "mask_pixels": 5833,
+      "changed": 5821,
+      "changed_outside_mask": 0,
+      "equal_old": true
+    },
+    {
+      "case": "BRRR",
+      "mode": "anime_lama",
+      "mask": "archived experimental color mask",
+      "mask_pixels": 6976,
+      "changed": 6975,
+      "changed_outside_mask": 0,
+      "equal_old": true
+    }
+  ]
+}
