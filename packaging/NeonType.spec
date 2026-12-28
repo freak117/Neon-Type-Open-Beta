@@ -31,6 +31,22 @@ a = Analysis(
     noarchive=False,
     optimize=0,
 )
+# QtGui's hook collects all platform input contexts. Neon Type uses native
+# Windows keyboard/IME rather than the optional Qt Virtual Keyboard product.
+_vk_files = {
+    'pyside6/qt6virtualkeyboard.dll',
+    'pyside6/plugins/platforminputcontexts/qtvirtualkeyboardplugin.dll',
+}
+def _qt_dest(entry):
+    return entry[0].replace(chr(92), '/').casefold()
+a.binaries = [entry for entry in a.binaries if _qt_dest(entry) not in _vk_files]
+a.datas = [entry for entry in a.datas if _qt_dest(entry) not in _vk_files]
+# Fail closed on a changed plugin/QML layout; do not strip unrelated Qt DLLs.
+_vk_left = [entry[0] for entry in [*a.binaries, *a.datas]
+            if any(s in _qt_dest(entry) for s in ('virtualkeyboard', 'qtvkb'))]
+if _vk_left:
+    raise RuntimeError('Unexpected Qt Virtual Keyboard assets: ' + ', '.join(_vk_left))
+
 pyz = PYZ(a.pure)
 
 exe = EXE(

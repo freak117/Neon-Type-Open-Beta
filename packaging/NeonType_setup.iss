@@ -39,6 +39,10 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 [Dirs]
 Name: "{app}\Data"; Flags: uninsneveruninstall
+[InstallDelete]
+; Upgrades only: remove known original 0.1.0 DLLs; preserve unknown/custom files and Data.
+Type: files; Name: "{app}\_internal\PySide6\plugins\platforminputcontexts\qtvirtualkeyboardplugin.dll"; Check: StockVirtualKeyboardFile('plugins\platforminputcontexts\qtvirtualkeyboardplugin.dll', 'bbf479e6380061699e734a32f4fe0b6fc8bc2de007ae53b0206e6e36abf1e3e2')
+Type: files; Name: "{app}\_internal\PySide6\Qt6VirtualKeyboard.dll"; Check: StockVirtualKeyboardFile('Qt6VirtualKeyboard.dll', '973369caa6d13fa08f6b1cd57004dcf4f137f8ef98ec6876ad07ba690ee0b9a3')
 [Files]
 Source: "..\..\dist\NeonType\NeonType.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\..\dist\NeonType\_internal\*"; DestDir: "{app}\_internal"; Flags: ignoreversion recursesubdirs createallsubdirs; Excludes: "*.onnx,*.pt,*.pth,*.safetensors,*.gguf,*.tflite"
@@ -55,6 +59,20 @@ Filename: "{app}\NeonType.exe"; Description: "{cm:LaunchProgram,Neon Type}"; Fla
   #define MaxPayloadRel 111
 #endif
 [Code]
+function StockVirtualKeyboardFile(const RelativeName, ExpectedSHA256: String): Boolean;
+var FileName: String;
+begin
+  Result := False;
+  FileName := ExpandConstant('{app}\_internal\PySide6\') + RelativeName;
+  if not FileExists(FileName) then Exit;
+  try
+    Result := CompareText(GetSHA256OfFile(FileName), ExpectedSHA256) = 0;
+  except
+    Log('Could not verify old Qt keyboard file; preserving it: ' + RelativeName);
+  end;
+  if not Result then Log('Keeping non-stock Qt keyboard file: ' + RelativeName);
+end;
+
 function PortableMode: Boolean;
 begin
   Result := ExpandConstant('{param:PORTABLE|0}') = '1';
