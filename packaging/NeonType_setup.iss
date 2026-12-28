@@ -46,6 +46,7 @@ Type: files; Name: "{app}\_internal\PySide6\Qt6VirtualKeyboard.dll"; Check: Stoc
 [Files]
 Source: "..\..\dist\NeonType\NeonType.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\..\dist\NeonType\_internal\*"; DestDir: "{app}\_internal"; Flags: ignoreversion recursesubdirs createallsubdirs; Excludes: "*.onnx,*.pt,*.pth,*.safetensors,*.gguf,*.tflite"
+Source: "..\..\dist\NeonType\ThirdParty\*"; DestDir: "{app}\ThirdParty"; Flags: ignoreversion recursesubdirs createallsubdirs
 [Icons]
 Name: "{autoprograms}\Neon Type 0.1.0 Open Beta"; Filename: "{app}\NeonType.exe"; Check: not PortableMode
 Name: "{autodesktop}\Neon Type 0.1.0 Open Beta"; Filename: "{app}\NeonType.exe"; Tasks: desktopicon; Check: not PortableMode
@@ -53,10 +54,10 @@ Name: "{autodesktop}\Neon Type 0.1.0 Open Beta"; Filename: "{app}\NeonType.exe";
 Filename: "{app}\NeonType.exe"; Description: "{cm:LaunchProgram,Neon Type}"; Flags: nowait postinstall skipifsilent; Check: not PortableMode
 
 
-; Long-path guard for this payload (longest relative entry: 111 UTF-16 units).
+; Long-path guard for this payload (longest relative entry: 116 UTF-16 units).
 ; Update MaxPayloadRel from the final dist for a changed packaging manifest.
 #ifndef MaxPayloadRel
-  #define MaxPayloadRel 111
+  #define MaxPayloadRel 116
 #endif
 [Code]
 function StockVirtualKeyboardFile(const RelativeName, ExpectedSHA256: String): Boolean;

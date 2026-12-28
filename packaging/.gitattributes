@@ -1,0 +1,3 @@
+# Preserve reviewed notice bytes, irrespective of Windows line-ending preferences.
+ThirdParty/** -text
+THIRD_PARTY_SHA256SUMS.txt -text

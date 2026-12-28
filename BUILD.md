@@ -17,6 +17,12 @@ With a compatible Inno Setup compiler installed, compile `packaging/NeonType_set
 
 Собственная копия приложения собирается из этих исходников под Windows x64, Python 3.13. Сначала соберите updater, затем основной EXE командами выше, используя отдельное окружение с зависимостями. Установщик компилируется из `packaging/NeonType_setup.iss` в Inno Setup. Папки `dist`, `work` и установленные модели не включаются в Git. Автоматический источник обновлений не настроен. Перед публичной публикацией отдельно проверим лицензии и сборку на чистой системе.
 
+## Packaging the third-party notices / Комплект сторонних лицензий
+
+The main PyInstaller recipe verifies the files in `packaging/ThirdParty/` against `packaging/THIRD_PARTY_SHA256SUMS.txt` and places them in `ThirdParty/` next to the executable. Include this whole directory in the portable ZIP; the Inno recipe includes the same directory in Setup. Unpack a portable update into a fresh folder (do not overlay the old ZIP); preserve your own `Data/` separately. Source sidecars such as the version-matched OpenCV/FFmpeg archive belong next to release downloads, not inside the program or its runtime. They do not clear every remaining redistribution question. See `ThirdParty/SOURCE_ACCESS.md` for current limitations.
+
+При сборке проверяются хэши файлов `packaging/ThirdParty/`; копия помещается рядом с EXE в `ThirdParty/`. Она нужна и в portable, и в установщике. Portable-обновление распаковывайте в новый каталог, сохраняя собственную `Data/`. Архивы соответствующих исходников распространяются отдельно от приложения. Наличие текстов лицензий само по себе не означает готовность к внешней раздаче.
+
 ## Source layout / Структура исходников
 
 | Directory | Contents |

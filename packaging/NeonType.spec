@@ -77,3 +77,8 @@ coll = COLLECT(
     upx_exclude=[],
     name='NeonType',
 )
+
+# Ship the reviewed notice snapshot beside the EXE, not inside the runtime.
+from runpy import run_path
+run_path(str(Path(SPECPATH) / 'stage_third_party.py'))['stage_notices'](
+    Path(SPECPATH), Path(DISTPATH) / 'NeonType')
