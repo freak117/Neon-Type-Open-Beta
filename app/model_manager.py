@@ -85,7 +85,8 @@ def dev_root():
     # to another installation to silently borrow models or a Python executable.
     if getattr(sys,"frozen",False):return None
     for p in (Path(__file__).resolve().parent,*Path(__file__).resolve().parents):
-        if (p/"models"/"python_path.txt").is_file() and (p/"lama_worker.py").is_file():return p
+        worker_here=(p/"lama_worker.py").is_file() or (p==HERE.parent and (HERE/"lama_worker.py").is_file())
+        if worker_here and (p/"models"/"python_path.txt").is_file():return p
     explicit=os.environ.get("NEON_DEV_ROOT")
     if explicit:
         p=Path(explicit)
@@ -375,6 +376,9 @@ def worker_info(kind):
     d=dev_root()
     if d:
         py=Path((d/"models"/"python_path.txt").read_text(encoding="utf-8").strip())
-        return py,d/("lama_worker.py" if kind=="lama" else "ai_worker.py"),d,d/"models"
+        name="lama_worker.py" if kind=="lama" else "ai_worker.py"
+        worker=d/name
+        if d==HERE.parent and not worker.is_file():worker=HERE/name
+        return py,worker,d,d/"models"
     raise RuntimeError("Модель или среда не установлена. Откройте «Модели».")
 

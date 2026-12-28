@@ -33,3 +33,12 @@ venv/
 /updaterwork/
 /final_setup/
 /qa_openbeta/
+
+/test_artifacts/
+/wizard_final.png
+/app/models/
+/app/Data/
+.ocrdeps/
+.lamadeps/
+.builddeps/
+.aideps/

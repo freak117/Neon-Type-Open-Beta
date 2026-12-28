@@ -1,9 +1,13 @@
 # -*- mode: python ; coding: utf-8 -*-
 from PyInstaller.utils.hooks import collect_all
-
-datas = [('model_catalog.json','.'),('runtime_catalog.json','.'),('app.ico','.'),('app.png','.'),('update_config.json','.'),('release_version.txt','.'),(str(__import__('pathlib').Path(SPECPATH).parent / 'updaterdist' / 'NeonTypeUpdater.exe'),'.'),('lama_worker.py','workers'),('ai_worker.py','workers'),('adaptive_worker.py','workers')]
 from pathlib import Path
-vendor=Path(SPECPATH)/'adaptive_vendor'
+REPO = Path(SPECPATH).parent
+APP = REPO / 'app'
+
+datas = [(str(APP / name), '.') for name in ('model_catalog.json', 'runtime_catalog.json', 'app.ico', 'app.png', 'update_config.json', 'release_version.txt')]
+datas += [(str(REPO.parent / 'updaterdist' / 'NeonTypeUpdater.exe'), '.')]
+datas += [(str(APP / name), 'workers') for name in ('lama_worker.py', 'ai_worker.py', 'adaptive_worker.py')]
+vendor = APP / 'adaptive_vendor'
 datas += [(str(f),str(Path('workers/adaptive_vendor')/f.relative_to(vendor).parent)) for f in vendor.rglob('*') if f.is_file() and f.suffix in ('.py','.txt','.typed') and '__pycache__' not in f.parts]
 binaries = []
 hiddenimports = []
@@ -15,8 +19,8 @@ datas = [(f,d) for f,d in datas if not f.lower().endswith(('.onnx','.pt','.safet
 
 
 a = Analysis(
-    ['manga_studio.py'],
-    pathex=[],
+    [str(REPO / 'manga_studio.py')],
+    pathex=[str(REPO), str(APP)],
     binaries=binaries,
     datas=datas,
     hiddenimports=hiddenimports,
@@ -40,8 +44,8 @@ exe = EXE(
     strip=False,
     upx=True,
     console=False,
-    icon='app.ico',
-    version='version_info.txt',
+    icon=str(APP / 'app.ico'),
+    version=str(Path(SPECPATH) / 'version_info.txt'),
     disable_windowed_traceback=False,
     argv_emulation=False,
     target_arch=None,

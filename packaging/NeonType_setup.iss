@@ -15,9 +15,9 @@ MinVersion=10.0
 DisableWelcomePage=no
 DisableProgramGroupPage=yes
 AllowNoIcons=yes
-OutputDir=..\final_setup
+OutputDir=..\..\final_setup
 OutputBaseFilename=NeonType_Setup_0.1.0
-SetupIconFile=app.ico
+SetupIconFile=..\app\app.ico
 UninstallDisplayIcon={app}\NeonType.exe
 UninstallDisplayName=Neon Type 0.1.0 Open Beta
 WizardStyle=modern
@@ -40,8 +40,8 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 [Dirs]
 Name: "{app}\Data"; Flags: uninsneveruninstall
 [Files]
-Source: "..\dist\NeonType\NeonType.exe"; DestDir: "{app}"; Flags: ignoreversion
-Source: "..\dist\NeonType\_internal\*"; DestDir: "{app}\_internal"; Flags: ignoreversion recursesubdirs createallsubdirs; Excludes: "*.onnx,*.pt,*.pth,*.safetensors,*.gguf,*.tflite"
+Source: "..\..\dist\NeonType\NeonType.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\..\dist\NeonType\_internal\*"; DestDir: "{app}\_internal"; Flags: ignoreversion recursesubdirs createallsubdirs; Excludes: "*.onnx,*.pt,*.pth,*.safetensors,*.gguf,*.tflite"
 [Icons]
 Name: "{autoprograms}\Neon Type 0.1.0 Open Beta"; Filename: "{app}\NeonType.exe"; Check: not PortableMode
 Name: "{autodesktop}\Neon Type 0.1.0 Open Beta"; Filename: "{app}\NeonType.exe"; Tasks: desktopicon; Check: not PortableMode

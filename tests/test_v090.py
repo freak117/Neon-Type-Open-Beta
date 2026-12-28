@@ -55,7 +55,7 @@ def test_manager():
     assert "paddle" not in d.keys()
     d.auto.setChecked(True);d.profile.setCurrentIndex(d.profile.findData("lite"))
     assert d.keys()==list(m.PROFILES["lite"])
-    d.grab().save(str(Path(__file__).resolve().parents[1] / "wizard_final.png"))
+    d.grab().save(str(Path.cwd() / "wizard_final.png"))
     print("Manager: 8 hardware cases, download, resume, ignored Range, cancellation, hash, path guard, GUI auto/manual OK")
     return 0
 if __name__=="__main__":raise SystemExit(test_manager())

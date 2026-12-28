@@ -2,6 +2,8 @@
 import argparse,base64,ctypes as c,json,os
 from ctypes import wintypes as w
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "app"))
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 from update_core import canonical,verify,sha
 class BLOB(c.Structure):

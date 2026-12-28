@@ -1,6 +1,11 @@
 from __future__ import annotations
 import copy,csv,json,sys,time
 from pathlib import Path
+
+# Source checkout: runtime modules and resources live together in app/.
+# Frozen builds resolve these modules from the PyInstaller archive.
+if not getattr(sys, "frozen", False):
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "app"))
 from PySide6.QtCore import Qt,QRectF,QSignalBlocker,QSize,QPointF,QRect,QUrl
 from PySide6.QtGui import QPen,QColor,QImage,QPixmap,QKeySequence,QShortcut,QIcon,QDragEnterEvent,QFontDatabase,QPolygonF,QPainterPath,QPainter,QFont,QFontMetrics,QBrush,QPalette,QDesktopServices
 from PySide6.QtWidgets import (QApplication,QMainWindow,QWidget,QHBoxLayout,QVBoxLayout,QLabel,QPushButton,QListWidget,
@@ -1312,80 +1317,80 @@ def main():
     win=Window();win.setWindowIcon(app.windowIcon());ct.event('startup',status='ok')
     if '--residual0935-smoke-test' in sys.argv:
         try:
-            from test_v0935 import run
+            from tests.test_v0935 import run
             return run(win)
         except Exception:
             import traceback
             Path("residual0935_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 45
     if '--guard0934-smoke-test' in sys.argv:
         try:
-            from test_v0934 import run
+            from tests.test_v0934 import run
             return run(win)
         except Exception:
             import traceback
             Path("guard0934_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 39
     if '--smart0933-smoke-test' in sys.argv:
         try:
-            from test_v0933 import run
+            from tests.test_v0933 import run
             return run(win)
         except Exception:
             import traceback
             Path("smart0933_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 38
     if '--stabilize0932-smoke-test' in sys.argv:
         try:
-            from test_v0932 import run
+            from tests.test_v0932 import run
             return run(win)
         except Exception:
             import traceback
             Path("stabilize0932_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 37
     if '--stabilize0931-smoke-test' in sys.argv:
         try:
-            from test_v0931 import run
+            from tests.test_v0931 import run
             return run(win)
         except Exception:
             import traceback
             Path("stabilize0931_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 36
     if '--adaptive093-smoke-test' in sys.argv:
         try:
-            from test_v093 import run
+            from tests.test_v093 import run
             return run(win)
         except Exception:
             import traceback
             Path("adaptive093_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 35
     if '--p1-closure-smoke-test' in sys.argv:
         try:
-            from test_v0922 import run
+            from tests.test_v0922 import run
             return run(win)
         except Exception:
             import traceback
             Path("p1_closure_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 34
     if '--p1-smoke-test' in sys.argv:
         try:
-            from test_v0921 import run
+            from tests.test_v0921 import run
             return run(win)
         except Exception:
             import traceback
             Path("p1_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 33
     if '--dialogue-smoke-test' in sys.argv:
         try:
-            from test_v092 import run
+            from tests.test_v092 import run
             return run(win)
         except Exception:
             import traceback
             Path("dialogue_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 32
     if '--stability-smoke-test' in sys.argv:
         try:
-            from test_v091 import run
+            from tests.test_v091 import run
             return run(win)
         except Exception:
             import traceback
             Path('stability_smoke_error.txt').write_text(traceback.format_exc(),encoding='utf-8');return 31
     if '--manager-smoke-test' in sys.argv:
-        from test_v090 import test_manager
+        from tests.test_v090 import test_manager
         return test_manager()
     if '--adaptive-smoke-test' in sys.argv:
         try:
-            from test_v089 import run
+            from tests.test_v089 import run
             win.show();app.processEvents();return run(win)
         except Exception:
             import traceback
@@ -1393,65 +1398,65 @@ def main():
             return 1
     if '--quality-smoke-test' in sys.argv:
         try:
-            from test_v088 import run
+            from tests.test_v088 import run
             win.show();app.processEvents();return run(win)
         except Exception:
             import traceback
             Path('quality_smoke_error.txt').write_text(traceback.format_exc(),encoding='utf-8');return 25
     if '--review-smoke-test' in sys.argv:
         try:
-            from test_v087 import run
+            from tests.test_v087 import run
             win.show();app.processEvents();return run(win)
         except Exception:
             import traceback
             Path('review_smoke_error.txt').write_text(traceback.format_exc(),encoding='utf-8');return 24
     if '--graphite-smoke-test' in sys.argv:
         try:
-            from test_v086 import run
+            from tests.test_v086 import run
             win.show();app.processEvents();return run(win)
         except Exception:
             import traceback
             Path('graphite_smoke_error.txt').write_text(traceback.format_exc(),encoding='utf-8');return 23
     if '--warnings-smoke-test' in sys.argv:
         try:
-            from test_warning_dialog import run
+            from tests.test_warning_dialog import run
             win.show();app.processEvents();return run(win)
         except Exception as e:
             Path('warnings_smoke_error.txt').write_text(repr(e),encoding='utf-8');return 21
     if '--inspector-smoke-test' in sys.argv:
         try:
-            from test_inspector_splitter import run
+            from tests.test_inspector_splitter import run
             win.show();app.processEvents();return run(win)
         except Exception as e:
             Path('inspector_smoke_error.txt').write_text(repr(e),encoding='utf-8');return 20
     if '--font-smoke-test' in sys.argv:
         try:
-            from test_font_matching import run
+            from tests.test_font_matching import run
             win.show();app.processEvents();return run(win)
         except Exception as e:
             Path('font_smoke_error.txt').write_text(repr(e),encoding='utf-8');return 19
     if '--block-smoke-test' in sys.argv:
         try:
-            from test_v071 import run
+            from tests.test_v071 import run
             win.show();app.processEvents();return run(win)
         except Exception as e:
             Path('block_smoke_error.txt').write_text(repr(e),encoding='utf-8');return 18
     if '--chapter-smoke-test' in sys.argv:
         try:
-            from test_v070 import run
+            from tests.test_v070 import run
             win.show();app.processEvents();return run(win)
         except Exception as e:
             Path('chapter_smoke_error.txt').write_text(repr(e),encoding='utf-8');return 17
     if '--geometry-smoke-test' in sys.argv:
         try:
-            from test_v085 import run
+            from tests.test_v085 import run
             win.show();app.processEvents();return run(win)
         except Exception:
             import traceback
             Path("geometry_smoke_error.txt").write_text(traceback.format_exc(),encoding="utf-8");return 22
     if '--apply-smoke-test' in sys.argv:
         try:
-            from test_v084 import run
+            from tests.test_v084 import run
             win.show();app.processEvents();return run(win)
         except Exception:
             import traceback

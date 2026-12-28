@@ -1,9 +1,12 @@
 # -*- mode: python ; coding: utf-8 -*-
 
 
+from pathlib import Path
+APP = Path(SPECPATH).parent / 'app'
+
 a = Analysis(
-    ['neon_update_worker.py'],
-    pathex=[],
+    [str(APP / 'neon_update_worker.py')],
+    pathex=[str(APP)],
     binaries=[],
     datas=[],
     hiddenimports=[],
@@ -35,5 +38,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['app.ico'],
+    icon=[str(APP / 'app.ico')],
 )

@@ -129,7 +129,7 @@ class ReviewDialog(QDialog):
             for k,v in {'CUDA_VISIBLE_DEVICES':'-1','OMP_NUM_THREADS':'1','OPENBLAS_NUM_THREADS':'1','MKL_NUM_THREADS':'1','OPENCV_OPENCL_RUNTIME':'disabled','PYTHONDONTWRITEBYTECODE':'1'}.items():env.insert(k,v)
             self.proc.setProcessEnvironment(env)
             args=['--residual-review-worker',str(wd),str(self.models)]
-            if not getattr(sys,'frozen',False):args=['-B',str(Path(__file__).with_name('manga_studio.py'))]+args
+            if not getattr(sys,'frozen',False):args=['-B',str(Path(__file__).resolve().parents[1] / 'manga_studio.py')]+args
             self.proc.setProgram(sys.executable);self.proc.setArguments(args);self.proc.setWorkingDirectory(str(wd));self.proc.start();self.timer.start(90000)
         except Exception:self.fail("Не удалось запустить локальную проверку.")
     def fail(self,message):

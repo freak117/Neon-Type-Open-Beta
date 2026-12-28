@@ -1,12 +1,15 @@
 from pathlib import Path
+import os, sys
+CHECKOUT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(CHECKOUT / "app"))
 import numpy as np,sys,json,time,hashlib
 from PIL import Image
 import adaptive_cleaner as ac,adaptive_bridge as bridge,model_manager as mm
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(os.environ.get("NEON_LAB_ROOT", CHECKOUT.parents[1]))
 LAB=ROOT/"Документация и лаборатория"/"Лаборатория"/"CleanerLab_20261227"/"Stage2"
-OUT=Path(__file__).resolve().parent.parent/"test_artifacts"/"adaptive_benchmark"
-OUT.mkdir(exist_ok=True)
+OUT=Path(os.environ.get("NEON_BENCH_OUTPUT", CHECKOUT/"test_artifacts"))/"adaptive_benchmark"
+OUT.mkdir(parents=True,exist_ok=True)
 records=json.loads((LAB/"case_manifest.json").read_text(encoding="utf-8"))
 def rgb(p):
     with Image.open(p) as f:return np.array(f.convert("RGB"))
@@ -14,7 +17,7 @@ def mask(p):
     with Image.open(p) as f:return np.array(f.convert("L"))>0
 result=[]
 try:
-    chosen=records if "--all" in sys.argv else [z for z in records if z["id"] in {"GT03-01","GT05-01","GT07-01","H13","H20"}]
+    chosen=[z for z in records if z["group"] in ("regression","holdout")]
     if not chosen:chosen=records[:3]
     for i,z in enumerate(chosen,1):
         p=LAB/"cases"/z["id"];im=Image.open(p/"input.png").convert("RGB");a=np.array(im);x,y,r,d=z["box"]

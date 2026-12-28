@@ -119,7 +119,7 @@ def run(win):
             assert mm.storage_root()==root/"profile"/"data"
         print("Data nested path, explicit custom path, fallback PASS")
     if os.environ.get("NEON091_REAL_TEST"):
-        from test_v091 import real_lab
+        from tests.test_v091 import real_lab
         real_lab(win)
     print("0.9.1 regression suite PASS")
     return 0

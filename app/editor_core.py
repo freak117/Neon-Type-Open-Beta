@@ -2156,7 +2156,7 @@ def _ocr_lines(im,min_score=.60,details=False):
     if _OCR is None or _OCR_KEY!=key:
         _OCR=None;_OCR_KEY=None
         import sys
-        deps=Path(__file__).resolve().parent/'.ocrdeps'
+        deps=Path(__file__).resolve().parents[1]/'.ocrdeps'
         if deps.is_dir() and not getattr(sys,'frozen',False):sys.path.insert(0,str(deps))
         from rapidocr import RapidOCR
         _OCR=RapidOCR(params={'Global.log_level':'warning','EngineConfig.onnxruntime.intra_op_num_threads':4,'EngineConfig.onnxruntime.inter_op_num_threads':1,**paths})

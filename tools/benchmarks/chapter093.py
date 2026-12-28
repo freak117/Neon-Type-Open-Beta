@@ -1,14 +1,17 @@
 from pathlib import Path
+import os, sys
+CHECKOUT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(CHECKOUT / "app"))
 from collections import Counter
 import json,time,hashlib,sys
 import numpy as np
 from PIL import Image
 import editor_core as ec
 import adaptive_bridge as bridge
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(os.environ.get("NEON_LAB_ROOT", CHECKOUT.parents[1]))
 LAB=ROOT/"Документация и лаборатория"/"Лаборатория"/"Benchmark Blue Archive"
-OUT=Path(__file__).resolve().parent.parent/"test_artifacts"/"adaptive_chapter"
-OUT.mkdir(exist_ok=True)
+OUT=Path(os.environ.get("NEON_BENCH_OUTPUT", CHECKOUT/"test_artifacts"))/"adaptive_chapter"
+OUT.mkdir(parents=True,exist_ok=True)
 ann=json.loads((LAB/"blue_archive_ru_draft.json").read_text(encoding="utf-8-sig"))
 pgs=[];result=[]
 try:
