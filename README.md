@@ -2,6 +2,8 @@
 
 [English](README.md) | [Русский](README_RU.md)
 
+**[Illustrated beginner guide (PDF, Russian)](docs/Neon-Type-0.1.0-Guide-RU.pdf)** — real screenshots, numbered controls and a step-by-step workflow.
+
 **Windows desktop editor for manga and manhwa localization**
 
 I started Neon Type because I wanted to spend less time moving between different programs while translating a chapter. The idea is to keep cleaning, typesetting and translation edits in one place, without taking the final decision away from the editor.
@@ -62,7 +64,7 @@ I'll keep working on it as time and energy allow. This is a direction, not a fea
 
 [Build instructions](BUILD.md) · [Release notes](RELEASE_NOTES.md)
 
-[Download v0.1.0](https://github.com/freak117/Neon-Type-Open-Beta/releases/tag/v0.1.0)
+[Download v0.1.0](https://github.com/freak117/Neon-Type-Open-Beta/releases/tag/v0.1.0-r2)
 
 ## Source layout
 
