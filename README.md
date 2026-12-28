@@ -18,11 +18,15 @@ If you try the beta, I'd especially like to know which parts of your actual work
 
 ![Original, clean background and typeset preview](examples/workflow.png)
 
-This is an original synthetic test page, rendered with Neon Type's actual classical cleaner and typesetting preview. It demonstrates the simple-bubble workflow, not removal over complex artwork.
+A real page from David Revoy’s webcomic *Pepper&Carrot*, episode 34 (CC BY 4.0). Six selected bubbles in the comparison were cleaned and typeset using Neon Type 0.1.0; regions and Russian translations were supplied manually. Faint traces may remain on close inspection. This is a simple-bubble demonstration, not automatic cleaning over complex artwork. [Artwork credits and license](examples/ATTRIBUTION.md).
 
 ![Neon Type editor in Open Beta 0.1.0](examples/editor.png)
 
 The editor keeps the source page, text regions and translation side by side. Drafts remain drafts until approved for export.
+
+## What we've tested
+
+[Selected cleaner research and real comparison images](examples/LAB_RESULTS.md): a color-background and residual-text review, an earlier GPU regression, and a controlled color-on-similar-luminance experiment. The results include misses and false alerts as well as successes. Experimental findings are not claims about the released version.
 
 **What I think works well so far**
 
