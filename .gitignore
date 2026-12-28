@@ -5,8 +5,8 @@ __pycache__/
 venv/
 .env
 .env.*
-Data/
-models/
+/Data/
+/models/
 *.onnx
 *.pt
 *.pth
