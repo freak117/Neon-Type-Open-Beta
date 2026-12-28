@@ -12,6 +12,12 @@
 
 *Pepper&Carrot*, episode 34, by David Revoy (CC BY 4.0), [full credits and changes](ATTRIBUTION.md). Actual 0.1.0 drafts, manually selected regions. [Residual review and experimental comparisons](LAB_RESULTS.md).
 
+### Two adjacent dark balloons — detection
+
+![Actual RT-DETR region detection](kr06-pair/comparison.png)
+
+Two separate regions on the full Korean page, no manual boxes. RT-DETR + RapidOCR + Comic Text Detector. [Details, settings and CC BY 4.0 attribution](kr06-pair/README.md).
+
 ### Private evaluation: repeat of the December 25 benchmark
 
 **The images below are small excerpts from official publisher previews, not openly licensed examples. Private evaluation only, no redistribution permission verified. Before making this repository public, obtain permission or make a clean public repository without these images in its history.** Do not reuse these excerpts in public announcements.
@@ -37,6 +43,10 @@ BRRR was removed in the earlier **experimental color mask** test. With that exac
 [Оригинал](source-real.png) · [Клин](cleaned-preview.png) · [Тайп](translated-preview.png) · [Скриншот редактора](editor.png)
 
 Реальная страница *Pepper&Carrot*, эпизод 34, CC BY 4.0. [Авторство и лицензия](ATTRIBUTION.md). [Исследование остатков](LAB_RESULTS.md#русский).
+
+### Два соседних чёрных облачка — детекция
+
+[Сравнение: оригинал и две отдельные рамки](kr06-pair/comparison.png) · [Инструменты, результат и авторство CC BY 4.0](kr06-pair/README.md). RT-DETR + RapidOCR + Comic Text Detector; рамки не пересекаются, распознавание текста отдельно не подтверждено.
 
 ### Приватная лаборатория: повтор сравнения от 25 декабря
 

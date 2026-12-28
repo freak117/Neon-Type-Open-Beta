@@ -1,0 +1,163 @@
+{
+  "version": "0.1.0",
+  "source_commit": "b5be3a57304e6614d8f7ffb25baef70ba1268282",
+  "tested_executable_sha256": "385618ee3f3c4efc44bff5f75494fa78bdc5a0507f563f2d0f4dcca991ac7063",
+  "source": "https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/hi-res/kr_Pepper-and-Carrot_by-David-Revoy_E32P06.jpg",
+  "episode_credits": "https://www.peppercarrot.com/kr/webcomic-sources/ep32_The-Battlefield__files.html",
+  "art_and_story": "David Revoy",
+  "korean_translation": "Jihoon Kim",
+  "art_license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "input_sha256": "23dbb4449c5c26b3a27ed5a012d3f1aec6ae6fe8043f9c55e693ff3533b9728b",
+  "official_source_digest_verified": true,
+  "original_dimensions": [
+    2481,
+    3503
+  ],
+  "display_crop_xyxy": [
+    925,
+    105,
+    1645,
+    570
+  ],
+  "detector_ui": "Целые реплики · RT-DETR",
+  "detector_id": "bubble",
+  "ocr_ui": "RapidOCR",
+  "ocr_id": "rapid",
+  "ctd_installed_and_invoked": true,
+  "rt_detr_onnx_sha256": "b5022ad46416b6fe4f88b0cc082cfd2ff5b1cfc624088c2f19879485493f5913",
+  "onnxruntime": "1.32.0",
+  "execution_providers": [
+    "CPUExecutionProvider"
+  ],
+  "whole_page_inference": true,
+  "manual_regions_added": 0,
+  "raw_detections": [
+    {
+      "kind": "bubble",
+      "score": 0.8674527406692505,
+      "box": [
+        1154,
+        131,
+        1416,
+        262
+      ],
+      "edge": false
+    },
+    {
+      "kind": "text_bubble",
+      "score": 0.8214161396026611,
+      "box": [
+        1220,
+        187,
+        1351,
+        250
+      ],
+      "edge": false
+    },
+    {
+      "kind": "bubble",
+      "score": 0.9392610788345337,
+      "box": [
+        1022,
+        248,
+        1536,
+        502
+      ],
+      "edge": false
+    },
+    {
+      "kind": "text_bubble",
+      "score": 0.9355995059013367,
+      "box": [
+        1071,
+        267,
+        1493,
+        454
+      ],
+      "edge": false
+    }
+  ],
+  "regions": [
+    {
+      "target": "KR06-01",
+      "reference_text_bbox": [
+        1220,
+        180,
+        1352,
+        264
+      ],
+      "editor_bbox": [
+        1217,
+        184,
+        1354,
+        253
+      ],
+      "editor_iou": 0.796641,
+      "raw_rt_text_bbox": [
+        1220,
+        187,
+        1351,
+        250
+      ],
+      "raw_rt_text_confidence": 0.821416,
+      "raw_rt_outer_bbox": [
+        1154,
+        131,
+        1416,
+        262
+      ],
+      "raw_rt_outer_confidence": 0.867453,
+      "saved_as": "review",
+      "approved": false,
+      "recognized_transcription": null
+    },
+    {
+      "target": "KR06-02",
+      "reference_text_bbox": [
+        1072,
+        268,
+        1492,
+        460
+      ],
+      "editor_bbox": [
+        1055,
+        258,
+        1502,
+        500
+      ],
+      "editor_iou": 0.745466,
+      "raw_rt_text_bbox": [
+        1071,
+        267,
+        1493,
+        454
+      ],
+      "raw_rt_text_confidence": 0.9356,
+      "raw_rt_outer_bbox": [
+        1022,
+        248,
+        1536,
+        502
+      ],
+      "raw_rt_outer_confidence": 0.939261,
+      "saved_as": "review",
+      "approved": false,
+      "recognized_transcription": null
+    }
+  ],
+  "editor_region_intersection_area_px": 0,
+  "editor_region_gap_y_px": 5,
+  "rt_outer_bbox_pair_iou": 0.022753,
+  "reference_role": "Pre-existing text-area annotations; used for scoring only, after inference.",
+  "same_boxes_after_project_roundtrip": true,
+  "same_boxes_as_archived_0_9_2": true,
+  "successful_ocr_or_cleaning_demonstrated": false,
+  "changed_pixels_between_native_captures": 3572,
+  "changed_pixels_outside_native_box_edge_bands": 0,
+  "illustrations_sha256": {
+    "original-crop.png": "80e939937c3fd8e111bfdd44f87138f30098688b7282722fc6ef313c13770ca4",
+    "detection-crop.png": "47764e474b1c01bbeecf600b5f0f4eb814c5d7b27dc6672a4f31f50bff67f5cf",
+    "comparison.png": "d36a249ff28d2ce0d8d5ca5ffbc1004bb594948e783d0b45259461840a83cd4d"
+  }
+}

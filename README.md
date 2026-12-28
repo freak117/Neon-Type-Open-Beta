@@ -28,6 +28,12 @@ The editor keeps the source page, text regions and translation side by side. Dra
 
 Private publisher-preview evaluation only; [source, conditions and redistribution caution](examples/GALLERY.md). More examples: [gallery](examples/GALLERY.md) · [settings guide](examples/SETTINGS_GUIDE.md).
 
+### Two adjacent dark balloons
+
+![Two separate regions with RT-DETR](examples/kr06-pair/comparison.png)
+
+Neon Type 0.1.0 detects two distinct Korean text regions on a full page, without manually drawing the boxes. RT-DETR + RapidOCR + Comic Text Detector; both remain pending review. [Example, settings and artwork credits](examples/kr06-pair/README.md).
+
 ## What we've tested
 
 [Selected cleaner research and real comparison images](examples/LAB_RESULTS.md): a color-background and residual-text review, an earlier GPU regression, and a controlled color-on-similar-luminance experiment. The results include misses and false alerts as well as successes. Experimental findings are not claims about the released version.

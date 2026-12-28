@@ -1,0 +1,15 @@
+# Два соседних облачка / Two adjacent balloons
+
+![Оригинальный фрагмент и настоящие рамки редактора. / Original crop and the editor's actual boxes.](comparison.png)
+
+**Русский.** Белые буквы на чёрном фоне, две реплики почти касаются. Neon Type 0.1.0 нашёл обе на полной странице. Это пример **поиска областей**, не клина и не распознавания корейского текста: обе области сохранились со статусом «Проверка», без расшифровки. Рамки на правой картинке — штатный слой редактора; вручную их не добавляли и не двигали.
+
+Чтобы повторить: откройте [оригинальную корейскую страницу 6](https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/hi-res/kr_Pepper-and-Carrot_by-David-Revoy_E32P06.jpg), установите RT-DETR, RapidOCR и Comic Text Detector, выберите **«Целые реплики · RT-DETR»** и **RapidOCR**, нажмите поиск областей на странице без существующих рамок. Здесь выбрано обычное направление чтения, не режим справа налево. Один и тот же фрагмент вырезан **после** анализа всей страницы. Между итоговыми рамками 5 пикселей; их IoU с заранее размеченными областями текста — **0,797 и 0,745**. После сохранения и повторного открытия проекта координаты не поменялись. Такой же результат для этих двух рамок был в архивном тесте 0.9.2: это проверка воспроизводимости, а не утверждение, что новый релиз стал точнее.
+
+**English.** The white lettering sits in two dark balloons that almost touch. Neon Type 0.1.0 found two separate regions on the full page. Both stayed **pending review**, with no transcription. The right-hand crop shows the editor’s own overlay, not hand-drawn boxes. Nothing was cleaned or translated in this example.
+
+To reproduce: open the [original Korean page 6](https://www.peppercarrot.com/0_sources/ep32_The-Battlefield/hi-res/kr_Pepper-and-Carrot_by-David-Revoy_E32P06.jpg), install RT-DETR, RapidOCR and Comic Text Detector, select the standard whole-dialogue detector (not right-to-left) and RapidOCR, then run region detection on the unmarked page. Only the displayed comparison is cropped. The editor boxes are 5 pixels apart; their IoU against the reference **text boxes** is **0.797 and 0.745**. They survived saving and reopening, and reproduce the archived 0.9.2 result. The raw network’s *outer balloon boxes* overlap slightly; they are not the two final editor regions.
+
+[Исходный фрагмент / Original crop](original-crop.png) · [Рамки редактора / Actual editor overlay](detection-crop.png) · [Координаты, модель, методика / Coordinates, model, method](results.json)
+
+**Иллюстрация / Artwork:** [*Pepper&Carrot*, episode 32, “The Battlefield”, Korean page 6](https://www.peppercarrot.com/kr/webcomic/ep32_The-Battlefield.html). Story and art by **David Revoy**; Korean translation by **[Jihoon Kim](https://framagit.org/imsesaok)**. [Source files and full credits](https://www.peppercarrot.com/kr/webcomic-sources/ep32_The-Battlefield__files.html). Artwork and translation: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes shown here: the same crop in both panels, an unmodified detection overlay in the right panel, and external captions/layout. No marks or changes were applied to the page itself.
