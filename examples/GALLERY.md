@@ -18,6 +18,12 @@
 
 Two separate regions on the full Korean page, no manual boxes. RT-DETR + RapidOCR + Comic Text Detector. [Details, settings and CC BY 4.0 attribution](kr06-pair/README.md).
 
+### Handwritten lettering on textured parchment
+
+![Original, clean, Russian typeset](pepper-carrot-parchment/workflow.png)
+
+Five manually selected regions; Smart Cleaner / Anime-LaMa, then classic mask / Anime-LaMa for the signatures. Russian lettering added separately. [Full walkthrough, measured results, screenshots and CC BY 4.0 attribution](pepper-carrot-parchment/README.md).
+
 ### Private evaluation: repeat of the December 25 benchmark
 
 **The images below are small excerpts from official publisher previews, not openly licensed examples. Private evaluation only, no redistribution permission verified. Before making this repository public, obtain permission or make a clean public repository without these images in its history.** Do not reuse these excerpts in public announcements.
@@ -47,6 +53,10 @@ BRRR was removed in the earlier **experimental color mask** test. With that exac
 ### Два соседних чёрных облачка — детекция
 
 [Сравнение: оригинал и две отдельные рамки](kr06-pair/comparison.png) · [Инструменты, результат и авторство CC BY 4.0](kr06-pair/README.md). RT-DETR + RapidOCR + Comic Text Detector; рамки не пересекаются, распознавание текста отдельно не подтверждено.
+
+### Рукописный текст на фактурном пергаменте
+
+[Оригинал, клин и русский тайп](pepper-carrot-parchment/workflow.png) · [Инструменты, результат, скриншоты и авторство CC BY 4.0](pepper-carrot-parchment/README.md). Пять участков выделены вручную, использованы Умный подбор / Anime-LaMa и классическая маска / Anime-LaMa; русский текст добавлен отдельно.
 
 ### Приватная лаборатория: повтор сравнения от 25 декабря
 

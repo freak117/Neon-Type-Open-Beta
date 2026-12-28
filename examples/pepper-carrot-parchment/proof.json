@@ -1,0 +1,177 @@
+{
+  "commit": "b5be3a57304e6614d8f7ffb25baef70ba1268282",
+  "exe_sha256": "385618ee3f3c4efc44bff5f75494fa78bdc5a0507f563f2d0f4dcca991ac7063",
+  "source_sha256": "960e38b4f368afcacb70f909474267b6f55e891e8451eed0d0fdc9ca90c0d627",
+  "source_page": "003.jpg",
+  "source_size": [
+    2481,
+    3503
+  ],
+  "frame": [
+    102,
+    102,
+    1224,
+    1123
+  ],
+  "roi_manual": true,
+  "ocr_run": false,
+  "gt_or_art_only_used": false,
+  "tools": {
+    "parchment-title": {
+      "box": [
+        853,
+        529,
+        1131,
+        717
+      ],
+      "layout_box": [
+        853,
+        529,
+        1131,
+        717
+      ],
+      "fitted_px": 35,
+      "line_text": "Диплом\nшколы Хаоса",
+      "requested_max_px": 35,
+      "mask_model": "hybrid",
+      "cleaner": "smart_adaptive",
+      "expand": 0,
+      "two_pass": false,
+      "force": false,
+      "manual_brush_strokes": 0,
+      "text": "Диплом\nшколы Хаоса",
+      "original_reading": "카오사 학위증",
+      "color": "#4D352A",
+      "font": "Segoe Print"
+    },
+    "parchment-cayenne": {
+      "box": [
+        796,
+        851,
+        921,
+        953
+      ],
+      "layout_box": [
+        796,
+        851,
+        921,
+        953
+      ],
+      "fitted_px": 24,
+      "line_text": "Кайенна",
+      "requested_max_px": 29,
+      "mask_model": "legacy",
+      "cleaner": "anime_lama",
+      "expand": 3,
+      "two_pass": false,
+      "force": false,
+      "manual_brush_strokes": 0,
+      "text": "Кайенна",
+      "original_reading": "카옌",
+      "color": "#624737",
+      "font": "Segoe Print"
+    },
+    "parchment-cumin": {
+      "box": [
+        976,
+        833,
+        1087,
+        908
+      ],
+      "layout_box": [
+        976,
+        833,
+        1087,
+        908
+      ],
+      "fitted_px": 26,
+      "line_text": "Кумин",
+      "requested_max_px": 29,
+      "mask_model": "legacy",
+      "cleaner": "anime_lama",
+      "expand": 3,
+      "two_pass": false,
+      "force": false,
+      "manual_brush_strokes": 0,
+      "text": "Кумин",
+      "original_reading": "커민",
+      "color": "#624737",
+      "font": "Segoe Print"
+    },
+    "parchment-thyme": {
+      "box": [
+        896,
+        948,
+        1078,
+        1018
+      ],
+      "layout_box": [
+        896,
+        948,
+        1078,
+        1018
+      ],
+      "fitted_px": 28,
+      "line_text": "Тимьян",
+      "requested_max_px": 28,
+      "mask_model": "legacy",
+      "cleaner": "anime_lama",
+      "expand": 3,
+      "two_pass": false,
+      "force": false,
+      "manual_brush_strokes": 0,
+      "text": "Тимьян",
+      "original_reading": "백리향",
+      "color": "#624737",
+      "font": "Segoe Print"
+    },
+    "parchment-dedication": {
+      "box": [
+        689,
+        1031,
+        1106,
+        1114
+      ],
+      "layout_box": [
+        689,
+        1031,
+        1106,
+        1114
+      ],
+      "fitted_px": 37,
+      "line_text": "~ Выдан Перчинке ~",
+      "requested_max_px": 42,
+      "mask_model": "hybrid",
+      "cleaner": "smart_adaptive",
+      "expand": 0,
+      "two_pass": false,
+      "force": false,
+      "manual_brush_strokes": 0,
+      "text": "~ Выдан Перчинке ~",
+      "original_reading": "~ 후추에게 수여함 ~",
+      "color": "#4D352A",
+      "font": "Segoe Print"
+    }
+  },
+  "clean_changed_pixels": 40205,
+  "clean_outside": 0,
+  "typed_outside": 0,
+  "verified_approved_regions": [
+    "parchment-title",
+    "parchment-cayenne",
+    "parchment-cumin",
+    "parchment-thyme",
+    "parchment-dedication"
+  ],
+  "final_export_sha256": "fb7af4173d2a4510c8fc630982462d7b5acfbfe05a4a525e2af8fc63994c8d2b",
+  "unchanged_after_save_reopen": true,
+  "notices": {
+    "neural": "Inspect the reconstruction by eye.",
+    "small_type": "The app flags small writing when the full page is scaled to 770 px wide; zoom for the signatures."
+  },
+  "baseline_failures": {
+    "CTD": "On guided regions, did not find four targets and left most of the bottom text.",
+    "Smart": "Did not finish the three signatures; returned results for the heading and dedication.",
+    "Classic": "Did not finish the heading and lower sentence. See chosen per-region settings."
+  }
+}

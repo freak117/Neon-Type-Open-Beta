@@ -34,6 +34,12 @@ Private publisher-preview evaluation only; [source, conditions and redistributio
 
 Neon Type 0.1.0 detects two distinct Korean text regions on a full page, without manually drawing the boxes. RT-DETR + RapidOCR + Comic Text Detector; both remain pending review. [Example, settings and artwork credits](examples/kr06-pair/README.md).
 
+### Handwritten text on parchment
+
+![Parchment lettering: original, cleaned, Russian typeset](examples/pepper-carrot-parchment/workflow.png)
+
+Five regions selected by hand; Smart Cleaner / Anime-LaMa and classic mask / Anime-LaMa (3 px). Russian lettering added separately in Segoe Print. Export verified after reopening; texture may be slightly smoothed inside the masks. [Settings, original, screenshots and credits](examples/pepper-carrot-parchment/README.md).
+
 ## What we've tested
 
 [Selected cleaner research and real comparison images](examples/LAB_RESULTS.md): a color-background and residual-text review, an earlier GPU regression, and a controlled color-on-similar-luminance experiment. The results include misses and false alerts as well as successes. Experimental findings are not claims about the released version.
